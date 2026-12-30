@@ -15,4 +15,4 @@ Python · C++ · pandas · NumPy · scikit-learn · Django · Git · Matplotlib
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/emanuel-lincic-06805a276)
+[LinkedIn](https://www.linkedin.com/in/emanuel-lincic/)
