@@ -11,7 +11,7 @@ Estudio Ingeniería en Inteligencia Artificial en la Universidad de San Andrés,
 
 ## Herramientas
 
-Python · C++ · pandas · NumPy · scikit-learn · Django · Git
+Python · C++ · pandas · NumPy · scikit-learn · Django · Git · Matplotlib
 
 ## Contacto
 
